@@ -18,6 +18,26 @@ rejections, and learns from every outcome.
 > your own fact sheet, CAPTCHAs are handed to you, and LinkedIn is never automated. The rules live in
 > [brain/constitution.md](brain/constitution.md); the agent can't change them.
 
+## Screenshots
+
+All screenshots show the offline demo: a simulated week of the real agent on fictional companies and a fictional
+candidate (Asha Rao, `.example` addresses). Your own data never appears in the repository.
+
+| | |
+|---|---|
+| **Next up**: the few things that need you, with the agent's status and the Stop button | **Board**: every job by stage, with trust badge and score |
+| ![Next up](docs/screenshots/next-up.png) | ![Board](docs/screenshots/board.png) |
+| **Verify**: a scam caught ("pay a training fee", Telegram-only HR, 12-day-old domain) with every signal and its evidence | **People**: founders and hiring managers, email status (verified / risky), evidence, LinkedIn notes to paste |
+| ![Verify a scam](docs/screenshots/verify-scam.png) | ![People](docs/screenshots/people.png) |
+| **Resume**: what was changed for this job, keyword coverage, checks that every line comes from your facts | **Application**: each form answer and where it came from; screenshot of the filled form |
+| ![Resume](docs/screenshots/resume.png) | ![Application](docs/screenshots/application.png) |
+| **Messages**: drafts to edit and approve, the thread, the inbox's classification | **Brain**: lessons learned from outcomes, playbook versions and their test scores |
+| ![Messages](docs/screenshots/messages.png) | ![Brain](docs/screenshots/brain.png) |
+| **Activity**: what the agent did, live | **Settings**: approval mode, Stop agent, live switches, limits |
+| ![Activity](docs/screenshots/activity.png) | ![Settings](docs/screenshots/settings.png) |
+
+<p align="center"><img src="docs/screenshots/phone-next-up.png" alt="Next up on a phone" width="300"><br><em>It works on a phone too.</em></p>
+
 ## Where each part of the job search happens
 
 | You asked | Where it happens | What you see |

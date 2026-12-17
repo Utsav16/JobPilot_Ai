@@ -73,6 +73,7 @@ class FillOutcome:
     screenshot_path: str | None = None    # the filled form
     after_screenshot_path: str | None = None
     final_url: str = ""
+    held_back: list[str] = field(default_factory=list)   # file fields not attached in a dry run (attaching can upload)
 
 
 def _norm(text: str | None) -> str:
@@ -428,6 +429,11 @@ class PlaywrightBrowser:
                 if problem:
                     out.problems.append(problem)
                     continue
+                if not submit and live.get("type") == "file":
+                    # Many ATS pages upload an attachment the moment it is chosen, so a dry run never attaches
+                    # files: nothing of the owner's leaves the browser until the owner allows a real submit.
+                    out.held_back.append(live.get("label") or live["name"])
+                    continue
                 try:
                     self._fill_one(page, live, value)
                 except self._errors as exc:
@@ -438,7 +444,8 @@ class PlaywrightBrowser:
             again = self._read(page)
             out.blockers = again.get("blockers") or []
             out.missing_required = [f.get("label") or f["name"] for f in again.get("fields") or []
-                                    if f.get("required") and _empty(f.get("value"))]
+                                    if f.get("required") and _empty(f.get("value"))
+                                    and (f.get("label") or f["name"]) not in out.held_back]
             out.screenshot_path = self._shoot(page, shot)
             if not submit or out.missing_required or out.blockers:
                 return out

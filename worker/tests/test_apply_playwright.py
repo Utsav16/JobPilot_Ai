@@ -67,7 +67,8 @@ def test_fill_only_screenshots_and_never_clicks_submit(browser, tmp_path) -> Non
              "value": "No"},
             {"name": "consent", "label": "I agree to the privacy policy", "type": "checkbox", "value": True}]
     out = browser.fill_form(uri("local_submit.html"), plan, submit=False, screenshot_path=tmp_path / "shot.png")
-    assert out.filled == ["first_name", "email", "resume", "auth", "sponsor", "consent"] and out.problems == []
+    assert out.filled == ["first_name", "email", "auth", "sponsor", "consent"] and out.problems == []
+    assert out.held_back == ["Resume/CV"]                  # a dry run never attaches files (they can upload at once)
     assert out.missing_required == ["Why do you want to work at Acme AI?"] and out.submitted is False
     assert Path(out.screenshot_path).read_bytes()[:8] == b"\x89PNG\r\n\x1a\n"
 
@@ -133,3 +134,18 @@ def test_submit_with_the_real_browser_is_a_dry_run_until_the_owner_enables_it(br
     done = submit(store, settings, application_id=app["id"], browser=browser, now=NOW)
     assert done["status"] == "submitted" and done["confirmation"] == "Thank you for applying"
     assert store.get("opportunities", app["opportunity_id"])["stage"] == "applied"
+
+
+def test_a_dry_run_never_attaches_files(browser, tmp_path):
+    """Attaching a file can upload it at once on real ATS pages, so dry runs hold files back."""
+    page = tmp_path / "form.html"
+    page.write_text('<form><label for="n">Full name</label><input id="n" name="name" required>'
+                    '<label for="r">Resume</label><input id="r" name="resume" type="file" required>'
+                    '<button type="submit">Submit application</button></form>', encoding="utf-8")
+    cv = tmp_path / "cv.pdf"
+    cv.write_bytes(b"%PDF-1.4 test")
+    plan = [{"label": "Full name", "name": "name", "type": "text", "value": "Asha Rao"},
+            {"label": "Resume", "name": "resume", "type": "file", "value": str(cv)}]
+    out = browser.fill_form(page.as_uri(), plan, submit=False, screenshot_path=tmp_path / "shot.png")
+    assert out.held_back == ["Resume"] and "resume" not in out.filled and not out.submitted
+    assert "Resume" not in out.missing_required

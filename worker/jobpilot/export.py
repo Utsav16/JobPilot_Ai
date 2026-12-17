@@ -30,11 +30,34 @@ def as_of(store: Store) -> datetime:
     return when if isinstance(when, datetime) else utcnow()
 
 
+def _repo_relative(value: Any, prefixes: tuple[str, ...]) -> Any:
+    """Local file paths under the repository become repo-relative ('data/demo/resumes/x.html'), so an exported file or
+    a screenshot of the dashboard never shows the machine's user name or folders. Works through JSON values."""
+    if isinstance(value, str):
+        for prefix in prefixes:
+            if value[:len(prefix)].lower() == prefix.lower():
+                return value[len(prefix):].lstrip("\\/").replace("\\", "/")
+        return value
+    if isinstance(value, list):
+        return [_repo_relative(v, prefixes) for v in value]
+    if isinstance(value, dict):
+        return {k: _repo_relative(v, prefixes) for k, v in value.items()}
+    return value
+
+
+def _prefixes() -> tuple[str, ...]:
+    from .config import REPO_ROOT
+
+    root = Path(REPO_ROOT).resolve()
+    return tuple(dict.fromkeys([str(root), root.as_posix()]))
+
+
 def snapshot(store: Store) -> dict[str, Any]:
-    """Every table's rows for the store's owner."""
+    """Every table's rows for the store's owner (local paths under the repository made repo-relative)."""
     tables: dict[str, list[dict[str, Any]]] = {}
+    prefixes = _prefixes()
     for table, cols in schema.TABLES.items():
-        rows = store.select(table)
+        rows = [_repo_relative(r, prefixes) for r in store.select(table)]
         drop = [c for c in cols if (table, c) in DROPPED_COLUMNS]
         tables[table] = [{**r, **{c: None for c in drop}} for r in rows] if drop else rows
     doc: dict[str, Any] = {"generated_at": iso(as_of(store)), "owner_id": store.owner_id, "tables": tables}
