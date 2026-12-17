@@ -1,0 +1,18 @@
+{
+  "exhaustive": {"nbHits": true, "typo": true},
+  "hitsPerPage": 10,
+  "nbHits": 516,
+  "page": 0,
+  "query": "",
+  "hits": [
+    {"_tags": ["story", "author_whoishiring", "story_50716605", "ask_hn"], "author": "whoishiring",
+     "created_at": "2026-12-01T16:01:40Z", "created_at_i": 1796140900, "num_comments": 920,
+     "objectID": "50716605", "story_id": 50716605, "title": "Ask HN: Who wants to be hired? (December 2026)"},
+    {"_tags": ["story", "author_whoishiring", "story_50716606", "ask_hn"], "author": "whoishiring",
+     "created_at": "2026-12-01T16:01:40Z", "created_at_i": 1796140900, "num_comments": 394,
+     "objectID": "50716606", "story_id": 50716606, "title": "Ask HN: Who is hiring? (December 2026)"},
+    {"_tags": ["story", "author_whoishiring", "story_50338728", "ask_hn"], "author": "whoishiring",
+     "created_at": "2026-11-02T16:01:37Z", "created_at_i": 1793635297, "num_comments": 373,
+     "objectID": "50338728", "story_id": 50338728, "title": "Ask HN: Who is hiring? (November 2026)"}
+  ]
+}

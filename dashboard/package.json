@@ -1,0 +1,27 @@
+{
+  "name": "jobpilot-dashboard",
+  "private": true,
+  "version": "0.1.0",
+  "description": "JobPilot dashboard: what needs you, every job the agent works on, approvals, the agent's switches. Opens from file:// with no server.",
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build:demo": "tsc --noEmit && vite build --mode demo",
+    "build:live": "tsc --noEmit && vite build --mode live",
+    "test": "vitest run",
+    "sample": "node scripts/make-sample.mjs && node scripts/make-sample-v2.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

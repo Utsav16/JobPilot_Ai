@@ -1,0 +1,16 @@
+{
+  "query": "\"Acme Freight\"",
+  "follow_up_questions": null,
+  "answer": null,
+  "images": [],
+  "results": [
+    {"url": "https://techdaily.example/2026/11/acme-freight-series-a", "title": "Acme Freight raises $12M Series A",
+     "content": "Acme Freight, which builds AI agents for mid-size shippers, raised a $12M Series A.",
+     "score": 0.91, "raw_content": null, "published_date": "Mon, 02 Nov 2026 08:00:00 GMT"},
+    {"url": "https://acmefreight.example/", "title": "Acme Freight",
+     "content": "Acme Freight builds AI agents that automate freight booking.", "score": 0.84, "raw_content": null},
+    {"url": "ftp://files.example/acme.pdf", "title": "Not a web page", "content": "ignored", "score": 0.2}
+  ],
+  "response_time": 1.12,
+  "request_id": "00000000-0000-4000-8000-000000000000"
+}

@@ -1,0 +1,10 @@
+{
+  "data": {
+    "first_name": "Priya", "last_name": "Nair", "email": "priya@acmefreight.example", "score": 91,
+    "domain": "acmefreight.example", "accept_all": false, "position": "CEO", "twitter": null, "linkedin_url": null,
+    "phone_number": null, "company": "Acme Freight", "sources": [],
+    "verification": {"date": "2026-12-10", "status": "valid"}
+  },
+  "meta": {"params": {"first_name": "Priya", "last_name": "Nair", "full_name": null, "domain": "acmefreight.example",
+                      "company": null, "max_duration": null}}
+}

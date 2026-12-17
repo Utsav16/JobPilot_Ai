@@ -1,0 +1,22 @@
+{
+  "id": "744000163333090",
+  "name": "GTM AI Engineer",
+  "uuid": "6151a867-a2ff-4ce2-82ce-000000000001",
+  "company": {"name": "Freshdesk", "identifier": "Freshdesk"},
+  "location": {"city": "Chennai", "region": "TN", "country": "in", "remote": false, "hybrid": true,
+               "hybridDescription": "3x/week onsite", "fullLocation": "Chennai, Tamil Nadu, India"},
+  "releasedDate": "2026-11-23T22:01:11.063Z",
+  "postingUrl": "https://jobs.smartrecruiters.com/Freshdesk/744000163333090-gtm-ai-engineer",
+  "applyUrl": "https://jobs.smartrecruiters.com/Freshdesk/744000163333090-gtm-ai-engineer?oga=true",
+  "jobAd": {
+    "sections": {
+      "companyDescription": {"title": "Company Description", "text": "<p>Software should help a business move.</p>"},
+      "jobDescription": {"title": "Job Description", "text": "<p>Build LLM agents for our go-to-market team.</p>"},
+      "qualifications": {"title": "Qualifications", "text": "<ul><li>4+ years of experience with Python and SQL</li></ul>"},
+      "additionalInformation": {"title": "Additional Information", "text": "<p>Hybrid role.</p>"}
+    }
+  },
+  "compensation": {"min": 2400000, "max": 3600000, "currency": "INR", "period": "YEARLY"},
+  "active": true,
+  "visibility": "PUBLIC"
+}

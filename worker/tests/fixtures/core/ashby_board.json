@@ -1,0 +1,61 @@
+{
+  "apiVersion": "1",
+  "jobs": [
+    {
+      "id": "3136a5a5-06fd-4c82-8b72-000000000001",
+      "title": "Solutions Engineer",
+      "department": "Go To Market",
+      "team": "Solutions",
+      "employmentType": "FullTime",
+      "location": "London",
+      "shouldDisplayCompensationOnJobPostings": true,
+      "secondaryLocations": [
+        {"location": "Remote - APAC", "address": {"postalAddress": {"addressCountry": "Singapore"}}}
+      ],
+      "publishedAt": "2026-12-01T16:06:43.318+00:00",
+      "isListed": true,
+      "isRemote": true,
+      "workplaceType": "Remote",
+      "address": {"postalAddress": {"addressRegion": "London", "addressCountry": "United Kingdom",
+                                    "addressLocality": "London"}},
+      "jobUrl": "https://jobs.ashbyhq.com/vectorly/3136a5a5-06fd-4c82-8b72-000000000001",
+      "applyUrl": "https://jobs.ashbyhq.com/vectorly/3136a5a5-06fd-4c82-8b72-000000000001/application",
+      "descriptionHtml": "<h2>Who we are</h2><p>Vectorly sells an AI agent platform.</p><p>Help customers ship generative AI agents: LLM prompts, RAG, agentic workflows and AI agents evaluation.</p>",
+      "descriptionPlain": "Who we are. Vectorly sells an AI agent platform.",
+      "compensation": {
+        "compensationTierSummary": "$150K – $190K • Offers Equity",
+        "scrapeableCompensationSalarySummary": "$150K - $190K",
+        "summaryComponents": [
+          {"minValue": 150000, "maxValue": 190000, "currencyCode": "USD", "interval": "1 YEAR",
+           "compensationType": "Salary"},
+          {"minValue": null, "maxValue": null, "currencyCode": null, "interval": null,
+           "compensationType": "EquityPercentage"}
+        ]
+      }
+    },
+    {
+      "id": "3136a5a5-06fd-4c82-8b72-000000000002",
+      "title": "Forward Deployed Engineer",
+      "location": "Bengaluru",
+      "secondaryLocations": [],
+      "publishedAt": "2026-12-02T10:00:00.000+00:00",
+      "isListed": false,
+      "isRemote": false,
+      "workplaceType": "OnSite",
+      "jobUrl": "https://jobs.ashbyhq.com/vectorly/3136a5a5-06fd-4c82-8b72-000000000002",
+      "descriptionHtml": "<p>Unlisted posting.</p>"
+    },
+    {
+      "id": "3136a5a5-06fd-4c82-8b72-000000000003",
+      "title": "Talent Partner",
+      "location": "London",
+      "secondaryLocations": [],
+      "publishedAt": "2026-12-03T10:00:00.000+00:00",
+      "isListed": true,
+      "isRemote": false,
+      "workplaceType": "Hybrid",
+      "jobUrl": "https://jobs.ashbyhq.com/vectorly/3136a5a5-06fd-4c82-8b72-000000000003",
+      "descriptionHtml": "<p>Hire great people.</p>"
+    }
+  ]
+}

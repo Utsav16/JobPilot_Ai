@@ -1,0 +1,9 @@
+Notes:
+"When exporting your connection data, you may notice that some of the email addresses are missing. You will only see email addresses for connections who have allowed their connections to see or download their email address using this setting https://www.linkedin.com/psettings/privacy/email. You can learn more here https://www.linkedin.com/help/linkedin/answer/261"
+
+First Name,Last Name,URL,Email Address,Company,Position,Connected On
+Priya,Sharma,https://www.linkedin.com/in/priya-sharma-demo,,"Acme AI, Inc.",Engineering Manager,12 Mar 2024
+Karan,Mehta,https://www.linkedin.com/in/karan-mehta-demo/,karan@acme-ai.example,Acme AI,Staff Engineer,01 Jan 2025
+Li,Wei,https://www.linkedin.com/in/li-wei-demo,,Untracked Corp,Analyst,05 May 2023
+Priya,Sharma,https://www.linkedin.com/in/priya-sharma-demo,,"Acme AI, Inc.",Engineering Manager,12 Mar 2024
+,,,,,,

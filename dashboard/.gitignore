@@ -1,0 +1,8 @@
+# build output and local scratch (browser profiles, screenshots, logs)
+node_modules/
+dist/
+.tmp/
+# the owner's exported data (real personal data) and local env files
+public/demo.json
+.env
+.env.*

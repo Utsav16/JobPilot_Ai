@@ -1,0 +1,39 @@
+# EXAMPLE application-form answers (fictional person). Copy to profile/answers.yaml (git-ignored) and edit.
+# The apply bot answers form fields ONLY from this file and facts.yaml. Anything missing → it stops and asks you.
+contact:
+  first_name: "Asha"
+  last_name: "Rao"
+  preferred_name: "Asha"
+  email: "asha.rao@example.com"
+  phone: "+91 90000 00000"
+  city: "Bengaluru"
+  country: "India"
+  timezone: "Asia/Kolkata"
+links:
+  linkedin: "https://www.linkedin.com/in/example"     # typed into forms only; never visited by the agent
+  github: "https://github.com/example"
+  portfolio: "https://example.github.io"
+work:
+  authorization: "Indian citizen. Open to remote roles (contractor or employer-of-record) and India-based roles."
+  requires_sponsorship: true          # for US/EU employment visas
+  willing_to_relocate: false
+  remote_ok: true
+  notice_period_days: 60
+  earliest_start: "2027-03-01"
+  current_title: "Operations Data Analyst"
+  years_experience: 2.5
+compensation:
+  # Only used when a form REQUIRES it. Leave null to make the agent ask you each time.
+  expected_inr_lpa: null
+  expected_usd_year: null
+  answer_style: "Open to a fair range for the role and location; happy to discuss."
+education:
+  degree: "B.Tech, Computer Science"
+  school: "Example Institute of Technology"
+  graduation_year: 2023
+eeo:                                   # voluntary self-identification questions
+  default: "Decline to answer"
+how_did_you_hear: "Company careers page"
+custom:                                # optional: exact answers for specific questions (matched by question text)
+  "Are you willing to work US Pacific hours two days a week?": "Yes, two days a week is fine."
+  "Do you have experience with customer-facing deployments?": "Yes. At ShipCo I worked directly with 25 warehouse supervisors to replace their weekly spreadsheet."

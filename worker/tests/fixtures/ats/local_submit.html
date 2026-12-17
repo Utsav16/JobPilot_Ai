@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Apply - Acme AI</title>
+<!-- Synthetic page: a Greenhouse-like form whose submit shows a confirmation in place (no server involved).
+     The image below points at an outside host; the test browser must block it. -->
+</head>
+<body>
+<img src="https://tracker.example/pixel.png" alt="">
+<form id="application_form" action="#" method="post"
+      onsubmit="event.preventDefault(); document.body.innerHTML = '<h1>Thank you for applying.</h1><p>Your application has been submitted.</p>';">
+  <div class="field"><label for="first_name">First Name *</label><input type="text" id="first_name" name="first_name" required></div>
+  <div class="field"><label for="email">Email *</label><input type="email" id="email" name="email" required></div>
+  <div class="field"><label for="resume">Resume/CV *</label><input type="file" id="resume" name="resume" required></div>
+  <div class="field"><label for="auth">Are you legally authorized to work in India? *</label>
+    <select id="auth" name="auth" required><option value="">--</option><option value="1">Yes</option><option value="0">No</option></select></div>
+  <fieldset class="field"><legend>Will you require visa sponsorship to work in India? *</legend>
+    <label><input type="radio" name="sponsor" value="yes" required> Yes</label>
+    <label><input type="radio" name="sponsor" value="no"> No</label></fieldset>
+  <div class="field"><label><input type="checkbox" name="consent" required> I agree to the privacy policy *</label></div>
+  <div class="field"><label for="why">Why do you want to work at Acme AI? *</label><textarea id="why" name="why" required></textarea></div>
+  <div class="field" style="display:none"><label for="hp">Website</label><input type="text" id="hp" name="hp"></div>
+  <button type="submit">Submit Application</button>
+</form>
+</body></html>

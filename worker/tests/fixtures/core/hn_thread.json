@@ -1,0 +1,38 @@
+{
+  "author": "whoishiring",
+  "created_at": "2026-12-01T16:01:40.000Z",
+  "id": 50716606,
+  "type": "story",
+  "title": "Ask HN: Who is hiring? (December 2026)",
+  "children": [
+    {
+      "author": "acme_cto", "created_at": "2026-12-02T09:00:00.000Z", "created_at_i": 1796216400,
+      "id": 50720001, "parent_id": 50716606, "story_id": 50716606, "type": "comment",
+      "text": "Acme Robotics (YC W24) | Senior ML Engineer &amp; Forward Deployed Engineer | Bengaluru, India | ONSITE | Full-time<p>We build warehouse picking agents. 3+ years of experience. Apply: <a href=\"https:&#x2F;&#x2F;acmerobotics.example&#x2F;jobs\" rel=\"nofollow\">https:&#x2F;&#x2F;acmerobotics.example&#x2F;jobs</a>",
+      "children": [
+        {"author": "curious", "id": 50720002, "parent_id": 50720001, "type": "comment",
+         "text": "Do you sponsor visas?", "children": []}
+      ]
+    },
+    {
+      "author": "beta_hiring", "created_at": "2026-12-02T10:00:00.000Z", "id": 50720003,
+      "parent_id": 50716606, "type": "comment",
+      "text": "Beta Payments | Senior Backend Engineer (Go) | New York, NY | ONSITE<p>Ledger services in Go.",
+      "children": []
+    },
+    {
+      "author": "gamma", "created_at": "2026-12-03T11:00:00.000Z", "id": 50720004, "parent_id": 50716606,
+      "type": "comment",
+      "text": "Gamma Labs (https:&#x2F;&#x2F;gammalabs.example) | REMOTE (US only) | Full-time<p>We&#x27;re hiring:<p>- AI Solutions Engineer<p>- Office Manager<p>Our platform runs LLM agents for clinics.",
+      "children": []
+    },
+    {
+      "author": "delta", "created_at": "2026-12-04T12:00:00.000Z", "id": 50720005, "parent_id": 50716606,
+      "type": "comment",
+      "text": "Delta AI | Applied AI Engineer (Remote) | Full-time | $120k-$160k<p>Location: anywhere in the world. Python, RAG, evals.",
+      "children": []
+    },
+    {"author": null, "created_at": "2026-12-04T13:00:00.000Z", "id": 50720006, "parent_id": 50716606,
+     "type": "comment", "text": null, "children": []}
+  ]
+}

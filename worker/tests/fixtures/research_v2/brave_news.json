@@ -1,0 +1,24 @@
+{
+  "type": "news",
+  "query": {"original": "\"Acme Freight\" funding OR raises OR launch OR launches"},
+  "results": [
+    {"type": "news_result", "title": "Acme Freight raises $12M Series A",
+     "url": "https://techdaily.example/2026/11/acme-freight-series-a",
+     "description": "The Bengaluru startup will hire forward deployed engineers.", "age": "1 month ago",
+     "page_age": "2026-11-02T08:00:00",
+     "meta_url": {"scheme": "https", "netloc": "techdaily.example", "hostname": "techdaily.example",
+                  "favicon": "https://imgs.search.brave.com/fake-favicon-1", "path": "› 2026 › 11 › acme-freight-series-a"},
+     "thumbnail": {"src": "https://imgs.search.brave.com/fake-thumb-1"}, "breaking": false},
+    {"type": "news_result", "title": "Acme Freight launches carrier email parsing",
+     "url": "https://logisticsweekly.example/acme-freight-launch",
+     "description": "Carrier email parsing is now generally available.", "age": "2 weeks ago",
+     "page_age": "2026-12-01T08:00:00",
+     "meta_url": {"scheme": "https", "netloc": "logisticsweekly.example", "hostname": "logisticsweekly.example",
+                  "favicon": "https://imgs.search.brave.com/fake-favicon-2", "path": "› acme-freight-launch"},
+     "breaking": false},
+    {"type": "news_result", "title": "Freight market update: spot rates fall again",
+     "url": "https://news.example/freight-market", "description": "Spot rates fell for a third week.",
+     "age": "3 days ago", "page_age": "2026-12-13T08:00:00",
+     "meta_url": {"scheme": "https", "netloc": "news.example", "hostname": "news.example", "path": "› freight-market"}}
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "offset": 0,
+  "limit": 100,
+  "totalFound": 2,
+  "content": [
+    {
+      "id": "744000163333090",
+      "name": "GTM AI Engineer",
+      "uuid": "6151a867-a2ff-4ce2-82ce-000000000001",
+      "refNumber": "P102948",
+      "company": {"identifier": "Freshdesk", "name": "Freshdesk"},
+      "releasedDate": "2026-11-23T22:01:11.063Z",
+      "location": {"city": "Chennai", "region": "TN", "country": "in", "remote": false, "hybrid": true,
+                   "fullLocation": "Chennai, Tamil Nadu, India"},
+      "ref": "https://api.smartrecruiters.com/v1/companies/Freshdesk/postings/744000163333090"
+    },
+    {
+      "id": "744000167225110",
+      "name": "Senior Director, HR Business Partner",
+      "company": {"identifier": "Freshdesk", "name": "Freshdesk"},
+      "releasedDate": "2026-12-15T14:04:16.818Z",
+      "location": {"city": "San Mateo", "region": "CA", "country": "us", "remote": false, "hybrid": true,
+                   "fullLocation": "San Mateo, CA, United States"},
+      "ref": "https://api.smartrecruiters.com/v1/companies/Freshdesk/postings/744000167225110"
+    }
+  ]
+}

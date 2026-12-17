@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "result": [
+    {
+      "update_id": 500,
+      "callback_query": {
+        "id": "4382bfdwdsb323b2d9",
+        "from": {"id": 1001, "is_bot": false, "first_name": "Asha", "language_code": "en"},
+        "message": {
+          "message_id": 7,
+          "from": {"id": 999, "is_bot": true, "first_name": "JobPilot", "username": "jobpilot_example_bot"},
+          "chat": {"id": 1001, "first_name": "Asha", "type": "private"},
+          "date": 1797411600,
+          "text": "JobPilot: Approve package: Forward Deployed Engineer @ Acme Freight"
+        },
+        "chat_instance": "-8822001100220011",
+        "data": "jp1:approve:{notification_id}"
+      }
+    },
+    {
+      "update_id": 501,
+      "message": {
+        "message_id": 8,
+        "from": {"id": 2002, "is_bot": false, "first_name": "Stranger"},
+        "chat": {"id": 2002, "first_name": "Stranger", "type": "private"},
+        "date": 1797411660,
+        "text": "/stop"
+      }
+    }
+  ]
+}

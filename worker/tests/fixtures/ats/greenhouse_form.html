@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Job Application for Forward Deployed Engineer at Acme AI</title></head>
+<body>
+<!-- Synthetic page modelled on a Greenhouse job board application form (fictional company). -->
+<div id="app_body">
+  <h1 class="app-title">Forward Deployed Engineer</h1>
+  <div class="company-name">at Acme AI</div>
+  <form id="application_form" action="#" method="post" enctype="multipart/form-data">
+    <div id="main_fields">
+      <div class="field">
+        <label for="first_name">First Name <span class="asterisk">*</span></label>
+        <input type="text" id="first_name" name="first_name" aria-required="true" autocomplete="given-name">
+      </div>
+      <div class="field">
+        <label for="last_name">Last Name <span class="asterisk">*</span></label>
+        <input type="text" id="last_name" name="last_name" aria-required="true">
+      </div>
+      <div class="field">
+        <label for="email">Email <span class="asterisk">*</span></label>
+        <input type="text" id="email" name="email" aria-required="true">
+      </div>
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input type="text" id="phone" name="phone">
+      </div>
+      <div class="field" id="resume_fieldset">
+        <label for="resume">Resume/CV <span class="asterisk">*</span></label>
+        <input type="file" id="resume" name="resume" aria-required="true" style="display:none">
+        <button type="button" class="link-button">Attach</button>
+      </div>
+      <div class="field">
+        <label for="cover_letter">Cover Letter</label>
+        <input type="file" id="cover_letter" name="cover_letter">
+      </div>
+    </div>
+    <div id="location_fields">
+      <div class="field">
+        <label for="location">Location (City) <span class="asterisk">*</span></label>
+        <input type="text" id="location" name="location" aria-required="true">
+      </div>
+    </div>
+    <div id="custom_fields">
+      <div class="field">
+        <label for="question_50001">LinkedIn Profile</label>
+        <input type="text" id="question_50001" name="question_50001">
+      </div>
+      <div class="field">
+        <label for="question_50002">Are you legally authorized to work in India? <span class="asterisk">*</span></label>
+        <select id="question_50002" name="question_50002" aria-required="true">
+          <option value="">--</option><option value="1">Yes</option><option value="0">No</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="question_50003">Will you now or in the future require visa sponsorship to work in the United States? <span class="asterisk">*</span></label>
+        <select id="question_50003" name="question_50003" aria-required="true">
+          <option value="">--</option><option value="1">Yes</option><option value="0">No</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="question_50004">What is your notice period? <span class="asterisk">*</span></label>
+        <select id="question_50004" name="question_50004" aria-required="true">
+          <option value="">Please select</option><option value="1">Immediately</option>
+          <option value="2">Less than 30 days</option><option value="3">30-60 days</option>
+          <option value="4">More than 60 days</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="question_50005">How did you hear about this job?</label>
+        <select id="question_50005" name="question_50005">
+          <option value="">--</option><option value="1">LinkedIn</option><option value="2">Company website</option>
+          <option value="3">Referral</option><option value="4">Other</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="question_50006">Why do you want to work at Acme AI? <span class="asterisk">*</span></label>
+        <textarea id="question_50006" name="question_50006" aria-required="true"></textarea>
+      </div>
+      <div class="field">
+        <label for="question_50007">Website</label>
+        <input type="text" id="question_50007" name="question_50007">
+      </div>
+    </div>
+    <div id="eeoc_fields">
+      <div class="field">
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender">
+          <option value="">Please select</option><option value="1">Male</option><option value="2">Female</option>
+          <option value="3">Decline To Self Identify</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="veteran_status">Veteran Status</label>
+        <select id="veteran_status" name="veteran_status">
+          <option value="">Please select</option><option value="1">I am not a protected veteran</option>
+          <option value="3">I don't wish to answer</option>
+        </select>
+      </div>
+    </div>
+    <div class="field">
+      <label><input type="checkbox" name="data_compliance[gdpr_requires_consent]" required>
+        I consent to storing my application data (GDPR) <span class="asterisk">*</span></label>
+    </div>
+    <input type="hidden" name="fingerprint" value="abc123">
+    <div class="field" style="display:none"><label for="hp_url">Personal website</label><input type="text" id="hp_url" name="hp_url"></div>
+    <input type="submit" id="submit_app" value="Submit Application">
+  </form>
+</div>
+</body></html>

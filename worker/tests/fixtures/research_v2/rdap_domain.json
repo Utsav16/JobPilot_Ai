@@ -1,0 +1,18 @@
+{
+  "objectClassName": "domain", "handle": "2901234_DOMAIN_EXAMPLE-REG", "ldhName": "ACMEFREIGHT.EXAMPLE",
+  "links": [{"value": "https://rdap.registry.example/domain/ACMEFREIGHT.EXAMPLE", "rel": "self",
+             "href": "https://rdap.registry.example/domain/ACMEFREIGHT.EXAMPLE", "type": "application/rdap+json"}],
+  "status": ["client transfer prohibited"],
+  "entities": [{"objectClassName": "entity", "handle": "9999", "roles": ["registrar"],
+                "publicIds": [{"type": "IANA Registrar ID", "identifier": "9999"}],
+                "vcardArray": ["vcard", [["version", {}, "text", "4.0"], ["fn", {}, "text", "Example Registrar, Inc."]]]}],
+  "events": [{"eventAction": "registration", "eventDate": "2019-04-02T09:15:00Z"},
+             {"eventAction": "expiration", "eventDate": "2027-04-02T09:15:00Z"},
+             {"eventAction": "last changed", "eventDate": "2026-03-01T10:00:00Z"},
+             {"eventAction": "last update of RDAP database", "eventDate": "2026-12-16T08:00:00Z"}],
+  "secureDNS": {"delegationSigned": false},
+  "nameservers": [{"objectClassName": "nameserver", "ldhName": "NS1.DNSHOST.EXAMPLE"},
+                  {"objectClassName": "nameserver", "ldhName": "NS2.DNSHOST.EXAMPLE"}],
+  "rdapConformance": ["rdap_level_0", "icann_rdap_technical_implementation_guide_0", "icann_rdap_response_profile_0"],
+  "notices": [{"title": "Terms of Use", "description": ["Service subject to the registry's terms of use."]}]
+}

@@ -1,0 +1,101 @@
+name: daily
+
+# A once-a-day fallback for the always-on agent: a few agent cycles against your Supabase project (collect, verify,
+# research, people, prepare, inbox, send what you approved). Use it when the machine that runs `jobpilot agent run`
+# is off; don't run both on the same day's work unless you want two runners (tasks are claimed, so they never do the
+# same task twice). It runs only when the repository variable JOBPILOT_DAILY_ENABLED is 'true'. Nothing is emailed
+# or submitted unless you approved it and the live switches allow it; there is no browser here, so applications
+# that need one wait for you. See docs/SETUP.md §9 and §11.
+on:
+  schedule:
+    - cron: "0 1 * * *" # 01:00 UTC = 06:30 IST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jobpilot-daily
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    if: vars.JOBPILOT_DAILY_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: worker
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: worker/pyproject.toml
+      - name: Install the worker
+        run: python -I -m pip install -e ".[anthropic]"
+      - name: Write private settings and facts from secrets (optional)
+        # Lets you keep config/settings.yaml and profile/facts.yaml out of the repository.
+        env:
+          SETTINGS_YAML: ${{ secrets.JOBPILOT_SETTINGS_YAML }}
+          FACTS_YAML: ${{ secrets.JOBPILOT_FACTS_YAML }}
+        run: |
+          umask 077
+          mkdir -p ../data
+          if [ -n "$SETTINGS_YAML" ]; then
+            printf '%s\n' "$SETTINGS_YAML" > "$RUNNER_TEMP/settings.yaml"
+            echo "JOBPILOT_SETTINGS=$RUNNER_TEMP/settings.yaml" >> "$GITHUB_ENV"
+          fi
+          if [ -n "$FACTS_YAML" ]; then
+            mkdir -p ../profile
+            printf '%s\n' "$FACTS_YAML" > ../profile/facts.yaml
+          fi
+      - name: Run agent cycles
+        env:
+          JOBPILOT_MODE: supabase
+          JOBPILOT_OWNER_ID: ${{ secrets.JOBPILOT_OWNER_ID }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+          EMBED_PROVIDER: ${{ vars.EMBED_PROVIDER || 'gemini' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
+          GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
+          GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
+          SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
+          # The run's own read-only token, only for a higher GitHub API rate limit during research.
+          GITHUB_TOKEN: ${{ github.token }}
+        # One line per step, then the day's digest (also stored as a 'note' event for the dashboard).
+        run: |
+          set -o pipefail
+          python -I -m jobpilot agent run --cycles 3 2>&1 | tee ../data/daily-summary.txt
+      - name: Weekly report (Mondays)
+        if: always()
+        continue-on-error: true
+        env:
+          JOBPILOT_MODE: supabase
+          JOBPILOT_OWNER_ID: ${{ secrets.JOBPILOT_OWNER_ID }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+          EMBED_PROVIDER: ${{ vars.EMBED_PROVIDER || 'gemini' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ "$(date -u +%u)" = "1" ]; then
+            python -I -m jobpilot report --out ../data/weekly-report.md
+          fi
+      - name: Upload the digest and report
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: jobpilot-daily-${{ github.run_id }}
+          path: |
+            data/daily-summary.txt
+            data/weekly-report.md
+          if-no-files-found: warn
+          retention-days: 14

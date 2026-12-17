@@ -1,0 +1,78 @@
+{"kind": "eligibility", "split": "dev", "label": "india_ok", "job": {"id": 9001, "company_name": "Acme Freight", "location_text": "Bengaluru, India", "description": "", "remote_flag": null}}
+{"kind": "eligibility", "split": "dev", "label": "global", "job": {"id": 9002, "company_name": "Acme Freight", "location_text": "Remote (Worldwide)", "description": "", "remote_flag": true}}
+{"kind": "eligibility", "split": "dev", "label": "us_only", "job": {"id": 9003, "company_name": "Acme Freight", "location_text": "San Francisco, CA", "description": "", "remote_flag": null}}
+{"kind": "eligibility", "split": "dev", "label": "eu_only", "job": {"id": 9004, "company_name": "Acme Freight", "location_text": "Berlin, Germany", "description": "", "remote_flag": null}}
+{"kind": "eligibility", "split": "dev", "label": "onsite_other", "job": {"id": 9005, "company_name": "Acme Freight", "location_text": "Kuwait City, Kuwait", "description": "", "remote_flag": null}}
+{"kind": "eligibility", "split": "dev", "label": "india_ok", "job": {"id": 9006, "company_name": "Acme Freight", "location_text": "Singapore", "description": "Serve clients from the Jakarta hub, or work remotely from New Zealand or India.", "remote_flag": null}}
+{"kind": "eligibility", "split": "dev", "label": "unclear", "job": {"id": 9007, "company_name": "Acme Freight", "location_text": "Remote", "description": "", "remote_flag": true}}
+{"kind": "eligibility", "split": "dev", "label": "us_only", "job": {"id": 9008, "company_name": "Acme Freight", "location_text": "Remote (US only)", "description": "We hire across India too.", "remote_flag": true}}
+{"kind": "eligibility", "split": "test", "label": "india_ok", "job": {"id": 9009, "company_name": "Acme Freight", "location_text": "Hyderabad, India (Hybrid)", "description": "", "remote_flag": false}}
+{"kind": "eligibility", "split": "test", "label": "global", "job": {"id": 9010, "company_name": "Acme Freight", "location_text": "REMOTE (3h overlap with CET)", "description": "", "remote_flag": true}}
+{"kind": "eligibility", "split": "test", "label": "eu_only", "job": {"id": 9011, "company_name": "Acme Freight", "location_text": "London, United Kingdom", "description": "", "remote_flag": null}}
+{"kind": "eligibility", "split": "test", "label": "us_only", "job": {"id": 9012, "company_name": "Acme Freight", "location_text": "Toronto, ON", "description": "", "remote_flag": null}}
+{"kind": "eligibility", "split": "test", "label": "onsite_other", "job": {"id": 9013, "company_name": "Acme Freight", "location_text": "APAC - Remote", "description": "Note: this role is based out of Singapore.", "remote_flag": true}}
+{"kind": "eligibility", "split": "test", "label": "onsite_other", "job": {"id": 9014, "company_name": "Acme Freight", "location_text": "Tokyo, Japan", "description": "", "remote_flag": null}}
+{"kind": "eligibility", "split": "test", "label": "global", "job": {"id": 9015, "company_name": "Acme Freight", "location_text": "Remote - Europe", "description": "The role is fully remote and can be done from anywhere.", "remote_flag": true}}
+{"kind": "eligibility", "split": "test", "label": "unclear", "job": {"id": 9016, "company_name": "Acme Freight", "location_text": "", "description": "", "remote_flag": null}}
+{"kind": "yoe", "split": "dev", "label": 3, "job": {"id": 9017, "company_name": "Acme Freight", "description": "\u2022 3+ years of experience building data pipelines"}}
+{"kind": "yoe", "split": "dev", "label": 2, "job": {"id": 9018, "company_name": "Acme Freight", "description": "\u2022 2-4 years of experience in a customer-facing role"}}
+{"kind": "yoe", "split": "dev", "label": 1, "job": {"id": 9019, "company_name": "Acme Freight", "description": "\u2022 1-2 years shipping LLM features or 3-4 years of classic ML"}}
+{"kind": "yoe", "split": "dev", "label": null, "job": {"id": 9020, "company_name": "Acme Freight", "description": "We were founded 12 years ago."}}
+{"kind": "yoe", "split": "dev", "label": 1, "job": {"id": 9021, "company_name": "Acme Freight", "description": "\u2022 Bachelor's degree; OR 5+ years of experience in lieu of a degree.\n\u2022 1+ years of Python"}}
+{"kind": "yoe", "split": "test", "label": 6, "job": {"id": 9022, "company_name": "Acme Freight", "description": "\u2022 6+ years of backend engineering"}}
+{"kind": "yoe", "split": "test", "label": 4, "job": {"id": 9023, "company_name": "Acme Freight", "description": "Requirements:\n\u2022 4+ years of experience\nNice to have:\n\u2022 8+ years leading teams"}}
+{"kind": "yoe", "split": "test", "label": 3, "job": {"id": 9024, "company_name": "Acme Freight", "description": "3+ years in fintech, able to join within 30 days."}}
+{"kind": "yoe", "split": "test", "label": null, "job": {"id": 9025, "company_name": "Acme Freight", "description": "No experience requirement is stated here."}}
+{"kind": "yoe", "split": "test", "label": 5, "job": {"id": 9026, "company_name": "Acme Freight", "description": "\u2022 At least five years of professional experience"}}
+{"kind": "family", "split": "dev", "label": "fde", "job": {"id": 9027, "company_name": "Acme Freight", "title": "Forward Deployed Engineer", "description": ""}}
+{"kind": "family", "split": "dev", "label": "aie", "job": {"id": 9028, "company_name": "Acme Freight", "title": "Applied AI Engineer", "description": ""}}
+{"kind": "family", "split": "dev", "label": "sol", "job": {"id": 9029, "company_name": "Acme Freight", "title": "Solutions Engineer, AI", "description": ""}}
+{"kind": "family", "split": "dev", "label": "mle", "job": {"id": 9030, "company_name": "Acme Freight", "title": "Machine Learning Engineer", "description": ""}}
+{"kind": "family", "split": "dev", "label": "ds", "job": {"id": 9031, "company_name": "Acme Freight", "title": "Deployment Strategist", "description": ""}}
+{"kind": "family", "split": "dev", "label": "drop", "job": {"id": 9032, "company_name": "Acme Freight", "title": "FDE Lead, Pune", "description": ""}}
+{"kind": "family", "split": "test", "label": "drop", "job": {"id": 9033, "company_name": "Acme Freight", "title": "Software Engineer, AI Infrastructure", "description": ""}}
+{"kind": "family", "split": "test", "label": "mle", "job": {"id": 9034, "company_name": "Acme Freight", "title": "Senior ML Engineer, Ranking", "description": ""}}
+{"kind": "family", "split": "test", "label": "drop", "job": {"id": 9035, "company_name": "Anthropic", "title": "Solutions Engineer Lead, LATAM", "description": ""}}
+{"kind": "family", "split": "test", "label": "aie", "job": {"id": 9036, "company_name": "Acme Freight", "title": "Lead Engineer, Voice Agents", "description": ""}}
+{"kind": "family", "split": "test", "label": "drop", "job": {"id": 9037, "company_name": "Acme Freight", "title": "Research Engineer, ML", "description": ""}}
+{"kind": "family", "split": "test", "label": "fde", "job": {"id": 9038, "company_name": "Acme Freight", "title": "AI Deployment Engineer", "description": ""}}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.866, "family": 0.5, "domain": 0.0, "stage": 0.5, "freshness": 0.286, "warm_path": 0.0, "artifact_feasible": 0.6}, "fit": 0}
+{"kind": "fit", "components": {"yoe": 1.0, "skills": 0.586, "family": 1.0, "domain": 0.0, "stage": 0.5, "freshness": 0.049, "warm_path": 0.0, "artifact_feasible": 0.2}, "fit": 3}
+{"kind": "fit", "components": {"yoe": 1.0, "skills": 0.464, "family": 1.0, "domain": 0.0, "stage": 0.5, "freshness": 0.974, "warm_path": 0.0, "artifact_feasible": 0.6}, "fit": 2}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.575, "family": 0.5, "domain": 0.5, "stage": 0.5, "freshness": 0.677, "warm_path": 0.0, "artifact_feasible": 0.6}, "fit": 0}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.49, "family": 1.0, "domain": 0.0, "stage": 0.5, "freshness": 0.064, "warm_path": 0.0, "artifact_feasible": 1.0}, "fit": 1}
+{"kind": "fit", "components": {"yoe": 1.0, "skills": 0.459, "family": 0.5, "domain": 0.5, "stage": 0.5, "freshness": 0.872, "warm_path": 0.0, "artifact_feasible": 1.0}, "fit": 2}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.301, "family": 0.5, "domain": 0.0, "stage": 0.5, "freshness": 0.437, "warm_path": 0.0, "artifact_feasible": 0.6}, "fit": 0}
+{"kind": "fit", "components": {"yoe": 0.7, "skills": 0.864, "family": 1.0, "domain": 0.0, "stage": 0.5, "freshness": 0.149, "warm_path": 0.0, "artifact_feasible": 0.2}, "fit": 1}
+{"kind": "fit", "components": {"yoe": 0.7, "skills": 0.859, "family": 1.0, "domain": 1.0, "stage": 0.5, "freshness": 0.32, "warm_path": 0.0, "artifact_feasible": 0.2}, "fit": 2}
+{"kind": "fit", "components": {"yoe": 0.7, "skills": 0.654, "family": 1.0, "domain": 1.0, "stage": 0.5, "freshness": 0.015, "warm_path": 0.0, "artifact_feasible": 0.2}, "fit": 2}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.891, "family": 1.0, "domain": 0.0, "stage": 0.5, "freshness": 0.951, "warm_path": 0.0, "artifact_feasible": 0.6}, "fit": 0}
+{"kind": "fit", "components": {"yoe": 1.0, "skills": 0.689, "family": 0.5, "domain": 0.5, "stage": 0.5, "freshness": 0.741, "warm_path": 0.0, "artifact_feasible": 0.2}, "fit": 2}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.625, "family": 0.5, "domain": 1.0, "stage": 0.5, "freshness": 0.641, "warm_path": 0.0, "artifact_feasible": 0.2}, "fit": 1}
+{"kind": "fit", "components": {"yoe": 1.0, "skills": 0.745, "family": 0.5, "domain": 1.0, "stage": 0.5, "freshness": 0.799, "warm_path": 0.0, "artifact_feasible": 0.6}, "fit": 2}
+{"kind": "fit", "components": {"yoe": 1.0, "skills": 0.859, "family": 1.0, "domain": 1.0, "stage": 0.5, "freshness": 0.713, "warm_path": 0.0, "artifact_feasible": 0.6}, "fit": 3}
+{"kind": "fit", "components": {"yoe": 1.0, "skills": 0.994, "family": 0.5, "domain": 0.5, "stage": 0.5, "freshness": 0.809, "warm_path": 0.0, "artifact_feasible": 1.0}, "fit": 2}
+{"kind": "fit", "components": {"yoe": 0.7, "skills": 0.893, "family": 0.5, "domain": 1.0, "stage": 0.5, "freshness": 0.553, "warm_path": 0.0, "artifact_feasible": 0.6}, "fit": 1}
+{"kind": "fit", "components": {"yoe": 0.7, "skills": 0.522, "family": 0.5, "domain": 0.0, "stage": 0.5, "freshness": 0.001, "warm_path": 0.0, "artifact_feasible": 0.6}, "fit": 0}
+{"kind": "fit", "components": {"yoe": 0.7, "skills": 0.954, "family": 1.0, "domain": 0.5, "stage": 0.5, "freshness": 0.327, "warm_path": 0.0, "artifact_feasible": 1.0}, "fit": 1}
+{"kind": "fit", "components": {"yoe": 0.7, "skills": 0.876, "family": 1.0, "domain": 0.0, "stage": 0.5, "freshness": 0.405, "warm_path": 0.0, "artifact_feasible": 0.2}, "fit": 1}
+{"kind": "fit", "components": {"yoe": 1.0, "skills": 0.88, "family": 0.5, "domain": 0.5, "stage": 0.5, "freshness": 0.527, "warm_path": 0.0, "artifact_feasible": 0.2}, "fit": 2}
+{"kind": "fit", "components": {"yoe": 0.7, "skills": 0.687, "family": 1.0, "domain": 0.5, "stage": 0.5, "freshness": 0.864, "warm_path": 0.0, "artifact_feasible": 0.2}, "fit": 2}
+{"kind": "fit", "components": {"yoe": 0.7, "skills": 0.34, "family": 1.0, "domain": 0.5, "stage": 0.5, "freshness": 0.195, "warm_path": 0.0, "artifact_feasible": 0.2}, "fit": 2}
+{"kind": "fit", "components": {"yoe": 1.0, "skills": 0.923, "family": 0.5, "domain": 0.0, "stage": 0.5, "freshness": 0.455, "warm_path": 0.0, "artifact_feasible": 0.6}, "fit": 2}
+{"kind": "fit", "components": {"yoe": 0.7, "skills": 0.536, "family": 0.5, "domain": 0.0, "stage": 0.5, "freshness": 0.399, "warm_path": 0.0, "artifact_feasible": 1.0}, "fit": 0}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.651, "family": 0.5, "domain": 0.0, "stage": 0.5, "freshness": 0.697, "warm_path": 0.0, "artifact_feasible": 1.0}, "fit": 0}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.404, "family": 1.0, "domain": 0.0, "stage": 0.5, "freshness": 0.203, "warm_path": 0.0, "artifact_feasible": 0.2}, "fit": 1}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.721, "family": 1.0, "domain": 0.0, "stage": 0.5, "freshness": 0.35, "warm_path": 0.0, "artifact_feasible": 1.0}, "fit": 0}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.776, "family": 1.0, "domain": 0.0, "stage": 0.5, "freshness": 0.941, "warm_path": 0.0, "artifact_feasible": 1.0}, "fit": 1}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.539, "family": 0.5, "domain": 0.0, "stage": 0.5, "freshness": 0.231, "warm_path": 0.0, "artifact_feasible": 1.0}, "fit": 0}
+{"kind": "fit", "components": {"yoe": 1.0, "skills": 0.808, "family": 1.0, "domain": 1.0, "stage": 0.5, "freshness": 0.316, "warm_path": 0.0, "artifact_feasible": 0.6}, "fit": 3}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.33, "family": 1.0, "domain": 1.0, "stage": 0.5, "freshness": 0.477, "warm_path": 0.0, "artifact_feasible": 0.6}, "fit": 1}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.69, "family": 1.0, "domain": 0.0, "stage": 0.5, "freshness": 0.598, "warm_path": 0.0, "artifact_feasible": 0.6}, "fit": 0}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.694, "family": 1.0, "domain": 0.5, "stage": 0.5, "freshness": 0.615, "warm_path": 0.0, "artifact_feasible": 0.6}, "fit": 2}
+{"kind": "fit", "components": {"yoe": 0.7, "skills": 0.771, "family": 1.0, "domain": 1.0, "stage": 0.5, "freshness": 0.99, "warm_path": 0.0, "artifact_feasible": 0.2}, "fit": 1}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.506, "family": 0.5, "domain": 1.0, "stage": 0.5, "freshness": 0.261, "warm_path": 0.0, "artifact_feasible": 0.6}, "fit": 0}
+{"kind": "fit", "components": {"yoe": 0.4, "skills": 0.473, "family": 1.0, "domain": 0.0, "stage": 0.5, "freshness": 0.164, "warm_path": 0.0, "artifact_feasible": 1.0}, "fit": 0}
+{"kind": "fit", "components": {"yoe": 0.7, "skills": 0.346, "family": 1.0, "domain": 0.0, "stage": 0.5, "freshness": 0.678, "warm_path": 0.0, "artifact_feasible": 0.2}, "fit": 1}
+{"kind": "fit", "components": {"yoe": 1.0, "skills": 0.617, "family": 1.0, "domain": 0.0, "stage": 0.5, "freshness": 0.488, "warm_path": 0.0, "artifact_feasible": 0.2}, "fit": 2}
+{"kind": "fit", "components": {"yoe": 0.7, "skills": 0.813, "family": 1.0, "domain": 0.0, "stage": 0.5, "freshness": 0.193, "warm_path": 0.0, "artifact_feasible": 0.2}, "fit": 1}

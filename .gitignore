@@ -1,0 +1,30 @@
+# personal data — never commit
+profile/
+data/
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+secrets/
+token*.json
+credentials*.json
+client_secret*.json
+config/settings.yaml
+Connections.csv
+exports/
+
+# build / tooling
+__pycache__/
+*.pyc
+.venv*/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dashboard/dist/
+dashboard/public/demo.json
+*.log
+.DS_Store
+dashboard/.tmp/
+.tmp/
+*.egg-info/

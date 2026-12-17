@@ -1,0 +1,15 @@
+{
+  "additionalPlain": "We review every application.",
+  "categories": {"commitment": "Full-time", "location": "Bengaluru", "team": "Applied AI",
+                 "allLocations": ["Bengaluru"]},
+  "createdAt": 1796140800000,
+  "descriptionPlain": "Ship LLM features for finance teams.",
+  "description": "<div>Ship LLM features for finance teams.</div>",
+  "id": "6ed76ce8-4156-4b60-b120-000000000001",
+  "lists": [{"text": "What we look for", "content": "<li>Python and SQL</li><li>Evals and RAG</li>"}],
+  "text": "AI Engineer, Ledger Agents",
+  "country": "IN",
+  "workplaceType": "hybrid",
+  "hostedUrl": "https://jobs.lever.co/ledgerco/6ed76ce8-4156-4b60-b120-000000000001",
+  "applyUrl": "https://jobs.lever.co/ledgerco/6ed76ce8-4156-4b60-b120-000000000001/apply"
+}

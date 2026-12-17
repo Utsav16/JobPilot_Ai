@@ -1,0 +1,20 @@
+[project]
+name = "jobpilot-mcp"
+version = "0.1.0"
+description = "MCP server (stdio) that lets Claude read and steer your JobPilot pipeline. It never sends email."
+requires-python = ">=3.11"
+# The `jobpilot` package itself comes from ../worker (`pip install -e worker`). It is deliberately not listed here,
+# so pip can never fetch an unrelated package called "jobpilot" from PyPI.
+dependencies = [
+  "mcp>=1.10,<3",
+]
+
+[project.scripts]
+jobpilot-mcp = "jobpilot_mcp.server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["jobpilot_mcp*"]

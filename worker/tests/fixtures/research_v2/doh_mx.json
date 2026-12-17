@@ -1,0 +1,4 @@
+{"Status": 0, "TC": false, "RD": true, "RA": true, "AD": false, "CD": false,
+ "Question": [{"name": "acmefreight.example", "type": 15}],
+ "Answer": [{"name": "acmefreight.example", "type": 15, "TTL": 300, "data": "10 mx1.acmefreight.example."},
+            {"name": "acmefreight.example", "type": 15, "TTL": 300, "data": "20 mx2.acmefreight.example."}]}

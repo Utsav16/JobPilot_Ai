@@ -1,0 +1,57 @@
+{
+  "jobs": [
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/acmeai/jobs/4001",
+      "data_compliance": [{"type": "gdpr", "requires_consent": false, "requires_processing_consent": false,
+                           "requires_retention_consent": false, "retention_period": null,
+                           "demographic_data_consent_applies": false}],
+      "internal_job_id": 3001,
+      "location": {"name": "San Francisco, CA | Bengaluru, India"},
+      "metadata": [{"id": 9001, "name": "Location Type", "value": "Hybrid", "value_type": "single_select"}],
+      "id": 4001,
+      "updated_at": "2026-12-10T10:00:00-05:00",
+      "requisition_id": "REQ-26-0001",
+      "title": "Forward Deployed Engineer",
+      "company_name": "Acme AI",
+      "first_published": "2026-12-08T09:30:00-05:00",
+      "language": "en",
+      "content": "&lt;div class=&quot;content-intro&quot;&gt;&lt;p&gt;&lt;strong&gt;About Acme AI&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Acme AI builds LLM agents for freight and logistics teams.&lt;/p&gt;&lt;/div&gt;&lt;h3&gt;What you&amp;#39;ll do&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;p&gt;Deploy our agents with customers and own outcomes end to end.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;Build RAG pipelines and evals in Python.&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;You have&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;3+ years of experience shipping production software&lt;/li&gt;&lt;li&gt;Strong SQL&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Our public API and SDK are documented at docs.acme-ai.example.&lt;/p&gt;&lt;p&gt;Acme AI is an equal opportunity employer.&lt;/p&gt;",
+      "departments": [{"id": 11, "name": "Engineering", "child_ids": [], "parent_id": null}],
+      "offices": [{"id": 21, "name": "San Francisco, CA", "location": "US", "child_ids": [], "parent_id": null}],
+      "ai_disclaimer": null
+    },
+    {
+      "absolute_url": "https://job-boards.greenhouse.io/acmeai/jobs/4002",
+      "internal_job_id": 3002,
+      "location": {"name": "New York, NY"},
+      "metadata": [{"id": 9001, "name": "Location Type", "value": "On-Site", "value_type": "single_select"}],
+      "id": 4002,
+      "updated_at": "2026-12-11T10:00:00-05:00",
+      "title": "Revenue Accounting Manager",
+      "company_name": "Acme AI",
+      "first_published": "2026-12-11T09:00:00-05:00",
+      "content": "&lt;p&gt;Own month-end close.&lt;/p&gt;",
+      "departments": [{"id": 12, "name": "Finance", "child_ids": [], "parent_id": null}],
+      "offices": []
+    },
+    {
+      "absolute_url": "https://acme-ai.example/careers/4003?gh_jid=4003",
+      "internal_job_id": 3003,
+      "location": {"name": "Remote"},
+      "metadata": [
+        {"id": 9001, "name": "Location Type", "value": "Remote", "value_type": "single_select"},
+        {"id": 9002, "name": "Target Remote Countries / States Locations [For Job Wrapping]",
+         "value": ["India", "Singapore"], "value_type": "multi_select"}
+      ],
+      "id": 4003,
+      "updated_at": "2026-12-12T10:00:00+00:00",
+      "title": "Applied AI Engineer",
+      "company_name": "Acme AI",
+      "first_published": null,
+      "content": "&lt;p&gt;Build agentic workflows with LLMs. 2-4 years of experience.&lt;/p&gt;",
+      "departments": [],
+      "offices": []
+    }
+  ],
+  "meta": {"total": 3}
+}

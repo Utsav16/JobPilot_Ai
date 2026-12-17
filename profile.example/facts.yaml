@@ -1,0 +1,65 @@
+# EXAMPLE profile (fictional person). Copy profile.example/ to profile/ (git-ignored) and replace with your facts.
+# Rule: the agent may only claim what is written here. Every fact has an id; outreach must cite fact ids.
+person:
+  name: "Asha Rao"
+  email: "asha.rao@example.com"
+  location: "Bengaluru, India (IST, UTC+5:30)"
+  headline: "Forward-deployed AI engineer for operations-heavy businesses"
+  years_experience: 2.5
+  work_authorization: "Indian citizen. Open to remote roles (contractor or employer-of-record) and India-based roles."
+  notice_period_days: 60
+  links:
+    github: "https://github.com/example"
+    linkedin: "https://www.linkedin.com/in/example"
+    portfolio: "https://example.github.io"
+
+skills:
+  languages: [Python, SQL, TypeScript]
+  ai: [LLM apps, text-to-SQL, evals, RAG, agents, GRPO, LoRA]
+  data: [Postgres, Snowflake, ETL, pandas]
+  tools: [FastAPI, React, Docker, GitHub Actions, Supabase]
+
+facts:
+  - id: acme-text2sql
+    org: "Acme Finance"
+    role: "Data Analyst"
+    period: "2024-07..2025-09"
+    text: "Built an LLM assistant that answers plain-English insurance-claims questions by writing SQL over 12 warehouse tables."
+    metrics: ["answer time down 55%", "12 tables", "4 analyst teams"]
+    tags: [llm, text-to-sql, finance, sql]
+    public: true
+  - id: acme-anomaly
+    org: "Acme Finance"
+    role: "Data Analyst"
+    period: "2024-07..2025-09"
+    text: "Flagged unusual claim payments across 250k claims a quarter before payout."
+    metrics: ["manual review time down 35%"]
+    tags: [anomaly-detection, finance, pipelines]
+    public: true
+  - id: shipco-dashboard
+    org: "ShipCo Logistics"
+    role: "Operations Data Analyst"
+    period: "2025-10..present"
+    text: "Built a nightly pipeline and web dashboard that replaced a weekly spreadsheet for 25 warehouse supervisors."
+    metrics: ["matched the old spreadsheet on 500 sample days before switch-over"]
+    tags: [etl, dashboards, logistics, react, testing]
+    public: true
+
+projects:
+  - id: reasoning-model
+    title: "Grader model with GRPO + LoRA"
+    text: "Trained a 1B model with GRPO and LoRA to grade short math explanations, evaluated on held-out problem types."
+    metrics: ["61% agreement with human graders on held-out problems"]
+    links: {repo: "https://github.com/example/grader"}
+    tags: [rl, grpo, lora, evals, pytorch]
+    public: true
+
+stories:   # STAR stories for interviews and outreach
+  - id: story-root-cause
+    situation: "Delivery time estimates looked wrong every Monday."
+    action: "Traced the pipeline end to end and found a time-zone bug in the weekend batch, not a model problem; fixed the batch and added a check."
+    result: "Monday estimates went back to normal for all three regions."
+    tags: [ownership, root-cause, logistics]
+    public: true
+
+preferences_note: "Prefers startups (seed to Series B) building agents for operations, logistics, fintech or developer tools."

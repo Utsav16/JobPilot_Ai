@@ -1,0 +1,55 @@
+# Copy to config/settings.yaml and edit. Secrets go in .env (see .env.example), never here.
+mode: local                 # local = SQLite in data/ ; supabase = your Supabase project
+timezone: Asia/Kolkata
+preferences:
+  families: [fde, aie, sol]
+  eligible: [india_ok, global, apac]
+  max_yoe_required: 4
+  your_yoe: 2.3
+  min_score: 50             # tuned on real postings (docs/TUNING.md)
+  preferred_stages: [seed, series_a, series_b]
+  domain_edge: [logistics, supply chain, e-commerce, fintech, operations, ride-hailing]
+  fresh_days: 14
+caps:
+  research_per_day: 5
+  ideas_per_day: 5
+  drafts_per_day: 10
+  send_per_day: 12
+  max_llm_cost_usd_per_day: 1.0
+  # v2
+  applications_per_day: 8
+  verifications_per_day: 60
+  people_lookups_per_day: 20
+  email_finder_per_day: 10
+  search_queries_per_day: 100
+  artifacts_per_week: 5
+llm:
+  provider: anthropic       # default for every task: gemini | anthropic | fake  (use YOUR OWN key in .env)
+  models: {}                # per-task overrides, e.g. {write: claude-sonnet-5-5, classify_reply: claude-haiku-5-5}
+  routes:                   # per-task provider. Public data only on Gemini's free tier (it may train on prompts);
+    verify: gemini          #   anything with your facts, resume, inbox or edits stays on the default provider
+    extract: gemini         #   (research includes your public facts for the "fit" section, so it stays too).
+    classify_job: gemini
+embed:
+  provider: gemini          # gemini | hash (offline). Embeds public pages + your profile; set hash to keep it local.
+
+# ---- v2: the always-on agent
+agent:
+  autonomy: approve_package # approve_each | approve_package (one tap per company) | auto (only above trust bar)
+  cycle_minutes: 30
+  max_active_opportunities: 15
+  auto_qualify_min_score: 75
+  auto_mode_min_trust: 0.8
+live:                       # real side effects. Safest defaults; loosen one stage at a time (docs/LIVE_TESTING.md)
+  send_enabled: false       # stage 1: read-only. Nothing is emailed even if approved.
+  send_to_self: true        # stages 2-3: approved emails go to SENDER_EMAIL, not the recipient.
+  submit_enabled: false     # stages 1-3: forms are filled + screenshotted, never submitted.
+search:
+  provider: none            # brave | tavily | none  (key in .env)
+people:
+  email_finder: pattern     # hunter | pattern (guess + MX check: never "verified") | none
+notify:
+  telegram: false           # approvals on your phone (TELEGRAM_BOT_TOKEN + TELEGRAM_CHAT_ID in .env)
+apply:
+  browser_channel: msedge   # msedge | chrome: Playwright drives your installed browser
+  headless: true

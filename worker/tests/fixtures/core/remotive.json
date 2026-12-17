@@ -1,0 +1,17 @@
+{
+  "00-warning": "Remotive API documentation: https://remotive.com/api-documentation",
+  "0-legal-notice": "Remotive API Legal Notice: please link back to the job URL on Remotive and mention Remotive as a source.",
+  "job-count": 2,
+  "total-job-count": 2,
+  "jobs": [
+    {"id": 1900001, "url": "https://remotive.com/remote-jobs/software-dev/applied-ai-engineer-1900001",
+     "title": "Applied AI Engineer", "company_name": "Nimbus Ops", "company_logo": "https://remotive.com/job/1900001/logo",
+     "category": "Software Development", "tags": ["llm", "python"], "job_type": "full_time",
+     "publication_date": "2026-12-13T08:15:41", "candidate_required_location": "Worldwide",
+     "salary": "$110k - $140k", "description": "<p>Build agentic workflows. RAG, evals and Python.</p>"},
+    {"id": 1900002, "url": "https://remotive.com/remote-jobs/software-dev/qa-analyst-1900002",
+     "title": "QA Analyst", "company_name": "Nimbus Ops", "category": "Software Development",
+     "job_type": "full_time", "publication_date": "2026-12-13T09:00:00", "candidate_required_location": "USA Only",
+     "salary": "", "description": "<p>Manual testing.</p>"}
+  ]
+}

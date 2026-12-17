@@ -1,0 +1,34 @@
+[
+  {
+    "additionalPlain": "We review every application.",
+    "additional": "<div>We review every application.</div>",
+    "categories": {"commitment": "Full-time", "location": "Bengaluru", "team": "Applied AI",
+                   "allLocations": ["Bengaluru", "Hyderabad"]},
+    "createdAt": 1796140800000,
+    "descriptionPlain": "Ship LLM features for finance teams.",
+    "description": "<div><strong>The role</strong></div><div>Ship LLM features for finance teams.</div>",
+    "id": "6ed76ce8-4156-4b60-b120-000000000001",
+    "lists": [
+      {"text": "What we look for", "content": "<li>At least two years of experience with Python</li><li>Evals and RAG</li>"}
+    ],
+    "text": "AI Engineer, Ledger Agents",
+    "country": "IN",
+    "workplaceType": "hybrid",
+    "hostedUrl": "https://jobs.lever.co/ledgerco/6ed76ce8-4156-4b60-b120-000000000001",
+    "applyUrl": "https://jobs.lever.co/ledgerco/6ed76ce8-4156-4b60-b120-000000000001/apply",
+    "salaryRange": {"currency": "INR", "interval": "per-year-salary", "min": 2500000, "max": 4000000}
+  },
+  {
+    "categories": {"commitment": "Full-time", "location": "Singapore, Singapore", "team": "Administrative",
+                   "allLocations": ["Singapore, Singapore"]},
+    "createdAt": 1796140800000,
+    "description": "<div>Support the office.</div>",
+    "id": "6ed76ce8-4156-4b60-b120-000000000002",
+    "lists": [],
+    "text": "Administrative Business Partner",
+    "country": "SG",
+    "workplaceType": "onsite",
+    "hostedUrl": "https://jobs.lever.co/ledgerco/6ed76ce8-4156-4b60-b120-000000000002",
+    "applyUrl": "https://jobs.lever.co/ledgerco/6ed76ce8-4156-4b60-b120-000000000002/apply"
+  }
+]

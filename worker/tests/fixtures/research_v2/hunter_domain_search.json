@@ -1,0 +1,25 @@
+{
+  "data": {
+    "domain": "acmefreight.example", "disposable": false, "webmail": false, "accept_all": false, "pattern": "{first}",
+    "organization": "Acme Freight", "description": null, "industry": "Transportation", "twitter": null,
+    "facebook": null, "linkedin": null, "instagram": null, "youtube": null, "technologies": [], "country": "IN",
+    "state": null, "city": null, "postal_code": null, "street": null, "headcount": "11-50",
+    "company_type": "privately held",
+    "emails": [
+      {"value": "rahul@acmefreight.example", "type": "personal", "confidence": 94,
+       "sources": [{"domain": "acmefreight.example", "uri": "https://acmefreight.example/blog/carrier-parsing",
+                    "extracted_on": "2026-10-01", "last_seen_on": "2026-12-01", "still_on_page": true}],
+       "first_name": "Rahul", "last_name": "Verma", "position": "Co-founder & CTO", "position_raw": "Co-founder & CTO",
+       "seniority": "executive", "department": "executive", "linkedin": null, "twitter": null, "phone_number": null,
+       "verification": {"date": "2026-12-01", "status": "valid"}},
+      {"value": "careers@acmefreight.example", "type": "generic", "confidence": 90, "sources": [],
+       "first_name": null, "last_name": null, "position": null, "position_raw": null, "seniority": null,
+       "department": null, "linkedin": null, "twitter": null, "phone_number": null,
+       "verification": {"date": null, "status": null}}
+    ],
+    "linked_domains": []
+  },
+  "meta": {"results": 2, "limit": 10, "offset": 0,
+           "params": {"domain": "acmefreight.example", "company": null, "type": "personal", "seniority": null,
+                      "department": null}}
+}

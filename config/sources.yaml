@@ -1,0 +1,122 @@
+# Job boards the collector reads (public applicant-tracking-system APIs).
+# Seeded on 16 Dec 2026 from the market research (boards that responded on 15 Dec 2026).
+# Add your own targets: find the token in the company's careers-page links
+#   (boards.greenhouse.io/<token>, jobs.lever.co/<token>, jobs.ashbyhq.com/<token>, apply.workable.com/<token>).
+# 'matched' = AI/FDE/solutions roles found on 15 Dec 2026 (for reference only).
+sources:
+  - {company: "OpenAI", kind: ashby, token: "openai", matched: 119}
+  - {company: "Databricks", kind: greenhouse, token: "databricks", matched: 104}
+  - {company: "Palantir", kind: lever, token: "palantir", matched: 79}
+  - {company: "Anthropic", kind: greenhouse, token: "anthropic", matched: 66}
+  - {company: "Mistral AI", kind: ashby, token: "mistral.ai", matched: 59}
+  - {company: "Sierra", kind: ashby, token: "sierra", matched: 55}
+  - {company: "Tiger Analytics", kind: workable, token: "tiger-analytics", matched: 48}
+  - {company: "Anduril", kind: greenhouse, token: "andurilindustries", matched: 39}
+  - {company: "Scale AI", kind: greenhouse, token: "scaleai", matched: 31}
+  - {company: "Snowflake", kind: ashby, token: "snowflake", matched: 28}
+  - {company: "Glean", kind: greenhouse, token: "gleanwork", matched: 27}
+  - {company: "Cognition", kind: ashby, token: "cognition", matched: 26}
+  - {company: "Intercom (Fin)", kind: greenhouse, token: "intercom", matched: 25}
+  - {company: "SpaceX / xAI", kind: greenhouse, token: "spacex", matched: 24}
+  - {company: "Cloudflare", kind: greenhouse, token: "cloudflare", matched: 23}
+  - {company: "Cohere", kind: ashby, token: "cohere", matched: 23}
+  - {company: "CoreWeave", kind: greenhouse, token: "coreweave", matched: 23}
+  - {company: "Rogo", kind: ashby, token: "rogo", matched: 22}
+  - {company: "Cresta", kind: greenhouse, token: "cresta", matched: 18}
+  - {company: "LangChain", kind: ashby, token: "langchain", matched: 18}
+  - {company: "Harvey", kind: ashby, token: "harvey", matched: 17}
+  - {company: "MongoDB", kind: greenhouse, token: "mongodb", matched: 17}
+  - {company: "Hebbia", kind: ashby, token: "hebbia-ai", matched: 15}
+  - {company: "Perplexity", kind: ashby, token: "perplexity", matched: 15}
+  - {company: "Ema", kind: ashby, token: "ema", matched: 14}
+  - {company: "Legora", kind: ashby, token: "legora", matched: 14}
+  - {company: "Decagon", kind: ashby, token: "decagon", matched: 13}
+  - {company: "ElevenLabs", kind: ashby, token: "elevenlabs", matched: 13}
+  - {company: "C3 AI", kind: greenhouse, token: "c3iot", matched: 12}
+  - {company: "Commure", kind: ashby, token: "commure", matched: 12}
+  - {company: "Hippocratic AI", kind: ashby, token: "hippocratic_ai", matched: 12}
+  - {company: "Mercor", kind: ashby, token: "mercor", matched: 12}
+  - {company: "Notion", kind: ashby, token: "notion", matched: 12}
+  - {company: "Rubrik", kind: greenhouse, token: "rubrik", matched: 11}
+  - {company: "Writer", kind: ashby, token: "writer", matched: 11}
+  - {company: "Baseten", kind: ashby, token: "baseten", matched: 10}
+  - {company: "Distyl AI", kind: ashby, token: "distyl", matched: 10}
+  - {company: "Exa", kind: ashby, token: "exa", matched: 10}
+  - {company: "Modal", kind: ashby, token: "modal", matched: 10}
+  - {company: "Fireworks AI", kind: ashby, token: "fireworks", matched: 9}
+  - {company: "Stripe", kind: greenhouse, token: "stripe", matched: 9}
+  - {company: "Twilio", kind: greenhouse, token: "twilio", matched: 9}
+  - {company: "GitLab", kind: greenhouse, token: "gitlab", matched: 8}
+  - {company: "Invisible Technologies", kind: greenhouse, token: "invisibletech", matched: 8}
+  - {company: "Snorkel AI", kind: greenhouse, token: "snorkelai", matched: 8}
+  - {company: "Together AI", kind: greenhouse, token: "togetherai", matched: 8}
+  - {company: "AssemblyAI", kind: greenhouse, token: "assemblyai", matched: 7}
+  - {company: "Clay", kind: ashby, token: "claylabs", matched: 7}
+  - {company: "Level AI", kind: lever, token: "levelai", matched: 7}
+  - {company: "Lovable", kind: ashby, token: "lovable", matched: 7}
+  - {company: "Ramp", kind: ashby, token: "ramp", matched: 7}
+  - {company: "Tennr", kind: ashby, token: "tennr", matched: 7}
+  - {company: "Arize AI", kind: greenhouse, token: "arizeai", matched: 6}
+  - {company: "CrewAI", kind: workable, token: "crewai", matched: 6}
+  - {company: "Sarvam AI", kind: ashby, token: "sarvam", matched: 6}
+  - {company: "Composio", kind: ashby, token: "composio", matched: 5}
+  - {company: "Deepgram", kind: ashby, token: "deepgram", matched: 5}
+  - {company: "Freshworks", kind: smartrecruiters, token: "Freshworks", matched: 5}
+  - {company: "InMobi", kind: greenhouse, token: "inmobi", matched: 5}
+  - {company: "Profound", kind: ashby, token: "profound", matched: 5}
+  - {company: "Turing", kind: greenhouse, token: "turing", matched: 5}
+  - {company: "Vercel", kind: greenhouse, token: "vercel", matched: 5}
+  - {company: "Braintrust", kind: ashby, token: "braintrust", matched: 4}
+  - {company: "Elastic", kind: greenhouse, token: "elastic", matched: 4}
+  - {company: "Hugging Face", kind: workable, token: "huggingface", matched: 4}
+  - {company: "Lyzr AI", kind: ashby, token: "lyzr", matched: 4}
+  - {company: "TrueFoundry", kind: greenhouse, token: "truefoundry", matched: 4}
+  - {company: "Brex", kind: greenhouse, token: "brex", matched: 3}
+  - {company: "Character.AI", kind: ashby, token: "character", matched: 3}
+  - {company: "Giga ML", kind: ashby, token: "gigaml", matched: 3}
+  - {company: "LiveKit", kind: ashby, token: "livekit", matched: 3}
+  - {company: "Okta", kind: greenhouse, token: "okta", matched: 3}
+  - {company: "Supabase", kind: ashby, token: "supabase", matched: 3}
+  - {company: "Abridge", kind: ashby, token: "abridge", matched: 2}
+  - {company: "Datadog", kind: greenhouse, token: "datadog", matched: 2}
+  - {company: "Pinecone", kind: ashby, token: "pinecone", matched: 2}
+  - {company: "Replit", kind: ashby, token: "replit", matched: 2}
+  - {company: "Sigmoid", kind: greenhouse, token: "sigmoid", matched: 2}
+  - {company: "Temporal", kind: ashby, token: "temporal", matched: 2}
+  - {company: "Ambience Healthcare", kind: ashby, token: "ambiencehealthcare", matched: 1}
+  - {company: "Anterior", kind: ashby, token: "anterior", matched: 1}
+  - {company: "Cartesia", kind: ashby, token: "cartesia", matched: 1}
+  - {company: "Mindtickle", kind: lever, token: "mindtickle", matched: 1}
+  - {company: "Observe.AI", kind: greenhouse, token: "observeai", matched: 1}
+  - {company: "Paytm", kind: lever, token: "paytm", matched: 1}
+  - {company: "Rilla", kind: ashby, token: "rilla", matched: 1}
+  - {company: "Typeface", kind: greenhouse, token: "typeface", matched: 1}
+  - {company: "Unify", kind: ashby, token: "unify", matched: 1}
+  - {company: "Unstructured", kind: ashby, token: "unstructured", matched: 1}
+  - {company: "Vapi", kind: ashby, token: "vapi", matched: 1}
+  - {company: "Weaviate", kind: ashby, token: "weaviate", matched: 1}
+  - {company: "Zilliz", kind: ashby, token: "zilliz", matched: 1}
+  - {company: "Atlan", kind: ashby, token: "atlan", matched: 0}
+  - {company: "CRED", kind: lever, token: "cred", matched: 0}
+  - {company: "Druva", kind: greenhouse, token: "druva", matched: 0}
+  - {company: "E2B", kind: ashby, token: "e2b", matched: 0}
+  - {company: "Glance (InMobi)", kind: greenhouse, token: "glance", matched: 0}
+  - {company: "Groww", kind: greenhouse, token: "groww", matched: 0}
+  - {company: "Hightouch", kind: ashby, token: "hightouch", matched: 0}
+  - {company: "Ironclad", kind: ashby, token: "ironcladhq", matched: 0}
+  - {company: "LlamaIndex", kind: ashby, token: "llamaindex", matched: 0}
+  - {company: "Meesho", kind: lever, token: "meesho", matched: 0}
+  - {company: "Poolside", kind: ashby, token: "poolside", matched: 0}
+  - {company: "Razorpay", kind: greenhouse, token: "razorpaysoftwareprivatelimited", matched: 0}
+  - {company: "Smallest.ai", kind: ashby, token: "smallest", matched: 0}
+  - {company: "SpotDraft", kind: ashby, token: "spotdraft", matched: 0}
+  - {company: "Vectara", kind: greenhouse, token: "vectara", matched: 0}
+  - {company: "Zapier", kind: ashby, token: "zapier", matched: 0}
+  - {company: "Zeta", kind: lever, token: "zeta", matched: 0}
+
+# Non-ATS sources (enable/disable here).
+feeds:
+  hn_whos_hiring: {enabled: true}      # latest 'Ask HN: Who is hiring?' thread via the HN Algolia API
+  remoteok: {enabled: true}            # https://remoteok.com/api (attribution required; links back to RemoteOK)
+  remotive: {enabled: true}            # https://remotive.com/api/remote-jobs (attribution required)
+  email_alerts: {enabled: false}       # LinkedIn/Wellfound job-alert emails in your Gmail (live mode only)

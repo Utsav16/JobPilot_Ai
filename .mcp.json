@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "jobpilot": {
+      "type": "stdio",
+      "command": "${JOBPILOT_PYTHON:-.venv/Scripts/python.exe}",
+      "args": ["-I", "-m", "jobpilot_mcp"],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

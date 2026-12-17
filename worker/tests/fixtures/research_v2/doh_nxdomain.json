@@ -1,0 +1,4 @@
+{"Status": 3, "TC": false, "RD": true, "RA": true, "AD": false, "CD": false,
+ "Question": [{"name": "nowhere.example", "type": 15}],
+ "Authority": [{"name": "example", "type": 6, "TTL": 900,
+                "data": "a.iana-servers.net. nstld.iana.org. 2026121601 1800 900 604800 86400"}]}

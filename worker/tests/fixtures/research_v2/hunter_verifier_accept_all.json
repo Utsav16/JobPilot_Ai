@@ -1,0 +1,8 @@
+{
+  "data": {"status": "accept_all", "result": "risky",
+           "_deprecation_notice": "Using result is deprecated, use status instead", "score": 70,
+           "email": "lena@ledgerly.example", "regexp": true, "gibberish": false, "disposable": false,
+           "webmail": false, "mx_records": true, "smtp_server": true, "smtp_check": false, "accept_all": true,
+           "block": false, "sources": []},
+  "meta": {"params": {"email": "lena@ledgerly.example"}}
+}
