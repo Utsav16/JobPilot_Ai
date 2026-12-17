@@ -107,9 +107,10 @@ def decision(items: Items) -> str | None:
     actions: list[str] = []
     if items.application is not None:
         status = items.application.get("status")
-        if status == "prepared":
+        if status in ("prepared", "needs_human", "failed"):
+            # undecided: waiting for the owner (approve it, answer a question the agent could not answer
+            # truthfully, or skip it). Only the owner's own "withdrawn" counts as skipping the application.
             return None
-        # withdrawn, or needs_human/failed before anyone approved it: not an approved action
         actions.append("approved" if status in APPLICATION_APPROVED else "skipped")
     for row in items.messages:
         status = row.get("status")

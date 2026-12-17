@@ -282,11 +282,18 @@ def run(store: Store, settings: Any, *, offline: bool = False, now: datetime | N
     """Run every step once. `http`/`gmail` let the demo and tests inject fakes; see module docstring."""
     now = now or utcnow()
     ctx_http = http
+    live_http = None
     if offline:
         settings = offline_settings(settings)
         if http is None:                      # research etc. get a client that refuses the network
             from .collect.http import offline_http
             ctx_http = offline_http()
+    elif http is None:
+        # live: always the real web. Without a client, research falls back to its synthetic offline web when the
+        # LLM is the fake one (no API key yet), which would invent facts about real companies.
+        import httpx
+
+        ctx_http = live_http = httpx.Client(timeout=httpx.Timeout(20.0, connect=10.0))
     ctx = Context(store=store, settings=settings, now=now, offline=offline, http=ctx_http, gmail=gmail)
     started = utcnow()
     results: dict[str, StepResult] = {}

@@ -272,9 +272,21 @@ def _company_step(module: str, attr: str, cap: str) -> Callable[[Cli, argparse.N
         fn = need(module, attr)
         kwargs: dict[str, Any] = {"company_ids": _ids(args.companies),
                                   "limit": args.limit or getattr(cli.settings.caps, cap)}
+        live_http = None
         if module == "research":
-            kwargs["http"] = _offline_http() if cli.offline else None
-        say(args.command, _count(fn(cli.store(), cli.settings, **kwargs)))
+            # live: always the real web (research falls back to its synthetic offline web when no client is given and
+            # the LLM is the fake one, which would invent facts about real companies)
+            if cli.offline:
+                kwargs["http"] = _offline_http()
+            else:
+                import httpx
+
+                live_http = kwargs["http"] = httpx.Client(timeout=httpx.Timeout(20.0, connect=10.0))
+        try:
+            say(args.command, _count(fn(cli.store(), cli.settings, **kwargs)))
+        finally:
+            if live_http is not None:
+                live_http.close()
         return EXIT_OK
     return command
 
@@ -476,6 +488,10 @@ def cmd_agent_run(cli: Cli, args: argparse.Namespace) -> int:
     from .agent import runner
 
     store = cli.store()
+    if not cli.offline and cli.settings.llm.provider == "fake":
+        say("agent", "WARNING: no LLM key (provider 'fake'): research, checks and forms use the real web, but briefs, "
+                     "emails and answers are offline placeholders. Add ANTHROPIC_API_KEY or GEMINI_API_KEY to .env "
+                     "and set llm.provider in config/settings.yaml before approving anything.")
     if args.once or args.cycles is not None:
         cycles = 1 if args.once else max(int(args.cycles), 1)
         code = EXIT_OK

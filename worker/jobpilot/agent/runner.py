@@ -204,7 +204,18 @@ def build_clients(settings: Any, *, offline: bool, clients: Mapping[str, Any] | 
     elif "telegram" not in given and telegram_configured(settings):
         out["telegram"] = TelegramClient(settings)
         owned.append(out["telegram"])
-    return out, frozenset(given), owned
+    injected = set(given)
+    if not offline and "http" not in given:
+        # A live run always reads the real web, whatever the LLM provider. Without a client, research, verify and
+        # people fall back to their synthetic offline web when the LLM is the fake one (no API key yet), which
+        # would invent "facts" about real companies. Each module still applies robots.txt, its user agent and the
+        # 1 request/second per host limit on this client.
+        import httpx
+
+        out["http"] = httpx.Client(timeout=httpx.Timeout(20.0, connect=10.0))
+        owned.append(out["http"])
+        injected.add("http")
+    return out, frozenset(injected), owned
 
 
 def optional_safe(module: str, attr: str) -> Any:
